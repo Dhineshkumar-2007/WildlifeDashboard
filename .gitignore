@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+wildlife-ai/dataset/wildlife
+wildlife-ai/dataset/wildlife.zip
+*.pt
+runs/
